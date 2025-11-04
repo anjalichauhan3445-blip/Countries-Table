@@ -1,0 +1,1089 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Countries and Capitals</title>
+    <style>
+        img{
+            height: 90px;
+            width: 100px;
+}
+
+table{
+    background-color:blanchedalmond
+}
+th{
+    background-color:cornsilk
+}
+td{
+    color:black
+}
+    </style>
+
+</head>
+<body>
+    <h1>List of 195 Countries with Capitals And Images with Area of Country</h1>
+    <table border="4px">
+        <thead>
+            <tr>
+                <th>Country</th>
+                <th>Capital</th>
+                <th>Area</th>
+                <th>Image</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Afghanistan</td>
+                <td>Kabul</td>
+                <td>652,867</td>
+                <th><img src="https://static.vecteezy.com/system/resources/thumbnails/035/904/291/original/afghanistan-vertical-flags-closeup-seamless-looping-background-looped-bump-texture-cloth-waving-slow-motion-status-3d-rendering-free-video.jpg" alt=""></th>
+           </tr>
+            <tr>
+                <td>Albania</td>
+                <td>Tirana</td>
+                <td>28,748</td>
+                <th><img src="https://cdn.pixabay.com/photo/2016/06/16/01/33/albania-1460357_1280.jpg" alt=""></th>
+            </tr>
+            <tr>
+                <td>Algeria</td>
+                <td>Algiers</td>
+                <td>2,381,741</td>
+                <th><img src="https://tse3.mm.bing.net/th/id/OIP.S-WZTWpg8LvpmPJQmMuYFwHaE8?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Andorra</td>
+                <td>Andorra la Vella</td>
+                <td>468</td>
+                <th><img src="https://cdn.britannica.com/83/5583-050-2F48FD32/Flag-Andorra.jpg" alt=""></th>
+            </tr>
+            <tr>
+                <td>Angola</td>
+                <td>Luanda</td>
+                <td>1,246,700</td>
+                <th><img src="https://www.theflagshop.co.uk/pub/media/wordpress/d3a7884b31fc4a739839cf76bfdc4f48.jpg" alt=""></th>
+            </tr>
+            <tr>
+                <td>Antigua and Barbuda</td>
+                <td>Saint John's</td>
+                <td>442</td>
+                <th><img src="https://www.theflagshop.co.uk/pub/media/wordpress/5758ed08a77ef87ff96ab47439730161.jpg" alt=""></th>
+            </tr>
+            <tr>
+                <td>Argentina</td>
+                <td>Buenos Aires</td>
+                <td>2,780,400</td>
+                <th><img src="https://nationaltoday.com/wp-content/uploads/2022/06/National-Flag-Day-in-Argentina.jpg" alt=""></th>
+            </tr>
+            <tr>
+                <td>Armenia</td>
+                <td>Yerevan</td>
+                <td>29,743</td>
+                <th><img src="https://tse2.mm.bing.net/th/id/OIP.A1xJlyMhZU79L5x5NsW62wHaEo?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Australia</td>
+                <td>Canberra</td>
+                <td>7,692,906</td>
+                <th><img src="https://th.bing.com/th/id/OIP.OTRoe3bEoQ3JXSeZiWAqKAHaHa?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Austria</td>
+                <td>Vienna</td>
+                <td>83,879</td>
+                <th><img src="https://th.bing.com/th/id/R.3611bf012a7a3b6db15b052d31625bac?rik=7%2fhROCYLBMx4FQ&riu=http%3a%2f%2fwww.rankflags.com%2fwp-content%2fuploads%2f2015%2f03%2fFlag-Of-Austria.png&ehk=8uvaqTxr6mJgwNRr1bvkR61JXswyx4JuAgVLMmnaGDE%3d&risl=&pid=ImgRaw&r=0" alt=""></th>
+            </tr>
+            <tr>
+                <td>Azerbaijan</td>
+                <td>Baku</td>
+                <td>86,600</td>
+                <th><img src="https://a-z-animals.com/media/2022/12/iStock-1317771475-2048x1080.jpg" alt=""></th>
+            </tr>
+            <tr>
+                <td>Bahamas</td>
+                <td>Nassau</td>
+                <td>13,939</td>
+                <th><img src="https://www.theflagshop.co.uk/media/catalog/product/cache/1aa45e34d8351bef7860daeb50e7952c/b/a/bahamas-flag-std.jpg" alt=""></th>
+            </tr>
+            <tr>
+                <td>Bahrain</td>
+                <td>Manama</td>
+                <td>760</td>
+                <th><img src="https://images.freeimages.com/images/large-previews/a30/national-flag-of-bahrain-1157128.jpg" alt=""></th>
+            </tr>
+            <tr>
+                <td>Bangladesh</td>
+                <td>Dhaka</td>
+                <td>148,460</td>
+                <th><img src="https://tse3.mm.bing.net/th/id/OIP.UwhZ7_aMYjcmlOuKAeyHGAHaEA?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Barbados</td>
+                <td>Bridgetown</td>
+                <td>430</td>
+                <th><img src="https://th.bing.com/th/id/OIP.XfwCABKnw5xwawoEsUpfdAHaFm?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Belarus</td>
+                <td>Minsk</td>
+                <td>207,600</td>
+                <th><img src="https://th.bing.com/th/id/R.b65fe0b1c12880ecba43ad4175bc38c8?rik=8R1tyqt7HNExdg&riu=http%3a%2f%2fwww.rankflags.com%2fwp-content%2fuploads%2f2015%2f03%2fBelarus-Country-Flag.jpg&ehk=slJ%2bsLvkxSaxDjakYf6uaAZJ4mWdXbct1BvQbN4MTGk%3d&risl=&pid=ImgRaw&r=0" alt=""></th>
+            </tr>
+            <tr>
+                <td>Belgium</td>
+                <td>Brussels</td>
+                <td>207,600</td>
+                <th><img src="https://lp-cms-production.imgix.net/2020-12/shutterstock_1505384369.jpg?auto=format&fit=crop&sharp=10&vib=20&ixlib=react-8.6.4&w=850&q=20&dpr=5" alt=""></th>
+            </tr>
+            <tr>
+                <td>Belize</td>
+                <td>Belmopan</td>
+                <td>22,966</td>
+                <th><img src="https://tse3.mm.bing.net/th/id/OIP.eR0_ps7Y9HBASSROejb3EgHaH9?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Benin</td>
+                <td>Porto-Novo</td>
+                <td>114,763</td>
+                <th><img src="https://cdn.mappr.co/wp-content/uploads/2023/11/flag-of-benin.jpg" alt=""></th>
+            </tr>
+            <tr>
+                <td>Bhutan</td>
+                <td>Thimphu</td>
+                <td>38,394</td>
+                <th><img src="https://cdn.mappr.co/wp-content/uploads/2023/10/bhutan-national-flag.jpg?w=1024&h=683&scale.option=fill&cw=1024&ch=683&cx=center&cy=center" alt=""></th>
+            </tr>
+            <tr>
+                <td>Bolivia</td>
+                <td>Sucre</td>
+                <td>1,098,581</td>
+                <th><img src="https://th.bing.com/th/id/OIP.MGSkWvrXmTJwxHp4ZJVprAHaHa?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Bosnia and Herzegovina</td>
+                <td>Sarajevo</td>
+                <td>51,197</td>
+                <th><img src="https://th.bing.com/th/id/R.22fd513b3a4bf12e5b110bc38f2b326c?rik=a76E5inBVWuSSQ&riu=http%3a%2f%2fwww.rankflags.com%2fwp-content%2fuploads%2f2015%2f03%2fBosnia-And-Herzegovina-National-Flag.jpeg&ehk=mlvIqdP%2bkgwVwJlU6YDRwgY4JifODpWTb8O5xmlLE94%3d&risl=&pid=ImgRaw&r=0" alt=""></th>
+            </tr>
+            <tr>
+                <td>Botswana</td>
+                <td>Gaborone</td>
+                <td>581,730</td>
+                <th><img src="https://img.freepik.com/premium-photo/flag-botswana_869423-1750.jpg" alt=""></th>
+            </tr>
+            <tr>
+                <td>Brazil</td>
+                <td>Brasília</td>
+                <td>8,515,770</td>
+                <th><img src="https://tse2.mm.bing.net/th/id/OIP.w3_jV1DBDVzu7WjF5NC8kAHaE8?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Brunei</td>
+                <td>Bandar Seri Begawan</td>
+                <td>5,765</td>
+                <th><img src="https://tse3.mm.bing.net/th/id/OIP.y9ihbE6F036yG0_0yQZoNAHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Bulgaria</td>
+                <td>Sofia</td>
+                <td>110,994</td>
+                <th><img src="https://th.bing.com/th/id/R.f6ccb66f7e2b8dd184c9f01c89e42599?rik=Fog53z9Dtm3VUQ&riu=http%3a%2f%2fwww.rankflags.com%2fwp-content%2fuploads%2f2015%2f03%2fBulgaria-Flag.jpg&ehk=8aNT2dZ3XTm0F1odlHtmIliNaYysMKClzJ4frR5pbNM%3d&risl=&pid=ImgRaw&r=0" alt=""></th>
+            </tr>
+            <tr>
+                <td>Burkina Faso</td>
+                <td>Ouagadougou</td>
+                <td>274,200</td>
+                <th><img src="https://tse3.mm.bing.net/th/id/OIP.fctFAnZFrCSZFXbSRpBgxwHaFj?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Burundi</td>
+                <td>Gitega</td>
+                <td>27,834</td>
+                <th><img src="https://tse3.mm.bing.net/th/id/OIP.GHm9sGqq75VZDwaTx1to-AHaFj?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Cabo Verde</td>
+                <td>Praia</td>
+                <td>4,033</td>
+                <th><img src="https://th.bing.com/th/id/OIP.36hkCVm37ivGM4QHy4ZgrwHaHa?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Cambodia</td>
+                <td>Phnom Penh</td>
+                <td>181,035</td>
+                <th><img src="https://th.bing.com/th/id/R.c4b8ec7c8db119a4341c84288fe28839?rik=fCy%2fk4zVvtGNgQ&riu=http%3a%2f%2fwww.rankflags.com%2fwp-content%2fuploads%2f2015%2f03%2fCambodia-National-Flag.jpeg&ehk=iaz2Md9bUdBdiMWqTOFgkZt%2fMJRovEdbkRgvOXmoekI%3d&risl=&pid=ImgRaw&r=0" alt=""></th>
+            </tr>
+            <tr>
+                <td>Cameroon</td>
+                <td>Yaoundé</td>
+                <td>475,442</td>
+                <th><img src="https://tse4.mm.bing.net/th/id/OIP.236nmaCvnWRSS42dVZuP3AHaFj?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Canada</td>
+                <td>Ottawa</td>
+                <td>9,984,670</td>
+                <th><img src="https://wallpapercave.com/wp/wp2353896.jpg" alt=""></th>
+            </tr>
+            <tr>
+                <td>Central African Republic</td>
+                <td>Bangui</td>
+                <td>623,000</td>
+                <th><img src="https://th.bing.com/th/id/OIP.XqTczbiu8fpGPnXLlvkh5wHaFj?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Chad</td>
+                <td>N'Djamena</td>
+                <td>1,284,000</td>
+                <th><img src="https://tse3.mm.bing.net/th/id/OIP.xKdgDsL2B-v3wbZ2kOjggAHaFj?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Chile</td>
+                <td>Santiago</td>
+                <td>756,626</td>
+                <th><img src="https://tse4.mm.bing.net/th/id/OIP.lWWm0Sp8UzhfGQUTqV0abwHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>China</td>
+                <td>Beijing</td>
+                <td>9,596,961</td>
+                <th><img src="https://th.bing.com/th/id/OIP.yty4KN3VGKW2mpqLB-6wwAHaFj?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Colombia</td>
+                <td>Bogotá</td>
+                <td>1,141,748</td>
+                <th><img src="https://tse2.mm.bing.net/th/id/OIP.q4Oup1AXO40KtEMUOz7I6AHaFR?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Comoros</td>
+                <td>Moroni</td>
+                <td>1,862</td>
+                <th><img src="https://www.theflagshop.co.uk/media/catalog/product/cache/1aa45e34d8351bef7860daeb50e7952c/c/o/comoros-flag-std.jpg" alt=""></th>
+            </tr>
+            <tr>
+                <td>Congo, Democratic Republic of the</td>
+                <td>Kinshasa</td>
+                <td>2,345,000</td>
+                <th><img src="https://tse4.mm.bing.net/th/id/OIP.4zVrhzRH1Inpj-siqaMU2AHaEg?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Congo, Republic of the</td>
+                <td>Brazzaville</td>
+                <td>342,000</td>
+                <th><img src="https://country-flags.org/downloads/republic-of-the-congo-flag/raster/republic-of-the-congo-flag-1280px-853px.png" alt=""></th>
+            </tr>
+            <tr>
+                <td>Costa Rica</td>
+                <td>San José</td>
+                <td>51,100</td>
+                <th><img src="https://tse1.mm.bing.net/th/id/OIP._SmpybcG9QhyO9MYTb6eggHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Côte d'Ivoire</td>
+                <td>Yamoussoukro</td>
+                <td>322,462</td>
+                <th><img src="https://media.istockphoto.com/photos/ivory-coast-national-flag-on-flagpole-picture-id490063445?k=6&m=490063445&s=612x612&w=0&h=LtgMPgytJPdAosgH7LP0R_ubbd4h2sfQMczVDOAYkBU=" alt=""></th>
+            </tr>
+            <tr>
+                <td>Croatia</td>
+                <td>Zagreb</td>
+                <td>56,594</td>
+                <th><img src="https://th.bing.com/th/id/OIP.yEZBX64V35xLhIIhgOKPjwHaE7?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Cuba</td>
+                <td>Havana</td>
+                <td>109,884</td>
+                <th><img src="https://tse2.mm.bing.net/th/id/OIP.N-dRtBO1UlVpVKP2E8HwTAHaEo?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Cyprus</td>
+                <td>Nicosia</td>
+                <td>9,251</td>
+                <th><img src="https://th.bing.com/th/id/OIP.QePJfcvjXyIoCWJfVe7OXQHaF7?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Czech Republic</td>
+                <td>Prague</td>
+                <td>78,871</td>
+                <th><img src="https://a-z-animals.com/media/2023/01/shutterstock_331663223.jpg" alt=""></th>
+            </tr>
+            <tr>
+                <td>Denmark</td>
+                <td>Copenhagen</td>
+                <td>42,952</td>
+                <th><img src="https://tse4.mm.bing.net/th/id/OIP.lTfpx6Bu_5hC1WMh45MR1wHaFM?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Djibouti</td>
+                <td>Djibouti</td>
+                <td>23,200</td>
+                <th><img src="https://th.bing.com/th/id/OIP.Cjo5oHAsLgJD8RLQhoYXngHaFL?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Dominica</td>
+                <td>Roseau</td>
+                <td>750</td>
+                <th><img src="https://th.bing.com/th/id/OIP.D1fcUo3mYjPVXp2AuRBrAwHaHa?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Dominican Republic</td>
+                <td>Santo Domingo</td>
+                <td>48,442</td>
+                <th><img src="https://tse3.mm.bing.net/th/id/OIP.wibSTsxQ6awyQNyAslM43wHaEK?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Ecuador</td>
+                <td>Quito</td>
+                <td>283,561</td>
+                <th><img src="https://tse2.mm.bing.net/th/id/OIP.m8aR9CkBqQdVzxAIzq5CcQHaEo?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Egypt</td>
+                <td>Cairo</td>
+                <td>386,660</td>
+                <th><img src="https://th.bing.com/th/id/OIP.aOzm0B6WBfV9OWs7xWzLjQHaEo?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>El Salvador</td>
+                <td>San Salvador</td>
+                <td>21,041</td>
+                <th><img src="https://node01.flagstat.net/media/image/1627r.jpg" alt=""></th>
+            </tr>
+            <tr>
+                <td>Equatorial Guinea</td>
+                <td>Malabo</td>
+                <td>28,051</td>
+                <th><img src="https://tse2.mm.bing.net/th/id/OIP.nd196QdQPj8WMTB8oVmA6wHaFj?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Eritrea</td>
+                <td>Asmara</td>
+                <td>117,600</td>
+                <th><img src="https://thedallasflagstore.com/wp-content/uploads/2019/02/eritra.jpg" alt=""></th>
+            </tr>
+            <tr>
+                <td>Estonia</td>
+                <td>Tallinn</td>
+                <td>45,335</td>
+                <th><img src="https://www.theflagshop.co.uk/media/catalog/product/cache/1aa45e34d8351bef7860daeb50e7952c/e/s/estonia-flag-std.jpg" alt=""></th>
+            </tr>
+            <tr>
+                <td>Eswatini</td>
+                <td>Mbabane</td>
+                <td>17,364</td>
+                <th><img src="https://tse3.mm.bing.net/th/id/OIP.suDhnZYPbDsXisP6VaU6fQHaEK?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Ethiopia</td>
+                <td>Addis Ababa</td>
+                <td>426,400</td>
+                <th><img src="https://i.pinimg.com/originals/b0/10/9d/b0109d744173042ddc541c154ed97544.png" alt=""></th>
+            </tr>
+            <tr>
+                <td>Fiji</td>
+                <td>Suva</td>
+                <td>18,275</td>
+                <th><img src="https://tse4.mm.bing.net/th/id/OIP.8lCsrNobW-0W-nRP9JfK0QHaEK?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Finland</td>
+                <td>Helsinki</td>
+                <td>338,462</td>
+                <th><img src="https://th.bing.com/th/id/OIP.wodNpLzqeao_DXAcg5lo3gHaFj?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>France</td>
+                <td>Paris</td>
+                <td>632,702</td>
+                <th><img src="https://tse3.mm.bing.net/th/id/OIP.h9v9ylYXS-uIoYmjFxzFywHaEo?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Gabon</td>
+                <td>Libreville</td>
+                <td>267,667</td>
+                <th><img src="https://th.bing.com/th/id/OIP.HFv5WXv4FQYZrCgQVzkUXwHaHa?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Gambia</td>
+                <td>Banjul</td>
+                <td>11,300</td>
+                <th><img src="https://th.bing.com/th/id/OIP.-2TxVGvatNAQLqiV7xumTQHaFs?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Georgia</td>
+                <td>Tbilisi</td>
+                <td>69,700</td>\
+                <th><img src="https://th.bing.com/th/id/OIP.EjH52RjADrN9POhcX8ghjQHaEK?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Germany</td>
+                <td>Berlin</td>
+                <td>357,022</td>
+                <th><img src="https://cdn11.bigcommerce.com/s-jlnmyr7gzf/images/stencil/1280x1280/products/37271/34913/germany-flag-std__88891.1626159289.jpg?c=2" alt=""></th>
+            </tr>
+            <tr>
+                <td>Ghana</td>
+                <td>Accra</td>
+                <td>238,533</td>
+                <th><img src="https://as1.ftcdn.net/v2/jpg/04/63/25/80/1000_F_463258030_HIb1Y0jIXZZ0QEHRrNcjbdpq8RUfz8IV.jpg" alt=""></th>
+            </tr>
+            <tr>
+                <td>Greece</td>
+                <td>Athens</td>
+                <td>131,957</td>
+                <th><img src="https://cdn.mappr.co/wp-content/uploads/2023/12/greek-flag-athens.jpg?w=2048&h=1365&scale.option=fill&cw=2048&ch=1365&cx=center&cy=center" alt=""></th>
+            </tr>
+            <tr>
+                <td>Grenada</td>
+                <td>Saint George's</td>
+                <td>344</td>
+                <th><img src="https://cdn2.vectorstock.com/i/1000x1000/01/46/waving-flag-of-grenada-vector-17230146.jpg" alt=""></th>
+            </tr>
+            <tr>
+                <td>Guatemala</td>
+                <td>Guatemala City</td>
+                <td>108,889</td>
+                <th><img src="https://tse4.mm.bing.net/th/id/OIP.JGt2eBN0i0nCuDtCjLWxNAHaFj?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Guinea</td>
+                <td>Conakry</td>
+                <td>245,857</td>
+                <th><img src="https://tse2.mm.bing.net/th/id/OIP.YM7xa3F0s_jELZ8vpIxuygHaFj?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Guinea-Bissau</td>
+                <td>Bissau</td>
+                <td>36,125</td>
+                <th><img src="https://tse3.mm.bing.net/th/id/OIP.WvAF5gOjr7jQr57oCwUQ2wHaFj?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Guyana</td>
+                <td>Georgetown</td>
+                <td>214,969</td>
+                <th><img src="https://tse3.mm.bing.net/th/id/OIP.YW1-gMShDoPDpmwEnvBpawHaFj?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Haiti</td>
+                <td>Port-au-Prince</td>
+                <td>27,750</td>
+                <th><img src="https://th.bing.com/th/id/R.9b1ee12e0f98a33aabd9bf04e3d5999b?rik=NMsV5Dr6u42USg&riu=http%3a%2f%2fwww.rankflags.com%2fwp-content%2fuploads%2f2015%2f05%2fWaving-Haiti-Flag.jpg&ehk=WkinG5%2f9onEdMpvW6UgnjkLTfRWes57Cd4uOLyApM7Y%3d&risl=&pid=ImgRaw&r=0" alt=""></th>
+            </tr>
+            <tr>
+                <td>Honduras</td>
+                <td>Tegucigalpa</td>
+                <td>112,777</td>
+                <th><img src="https://tse4.mm.bing.net/th/id/OIP.8b45rSR97zCvEp3tELYdoAHaE8?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Hungary</td>
+                <td>Budapest</td>
+                <td>93,026</td>
+                <th><img src="https://tse4.mm.bing.net/th/id/OIP.hd9vcI0-Bsm1y9slA2OwLwHaEK?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Iceland</td>
+                <td>Reykjavik</td>
+                <td>103,000</td>
+                <th><img src="https://th.bing.com/th/id/OIP.B0FhOx3e9IIRRRGSBhcWnQHaFD?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>India</td>
+                <td>New Delhi</td>
+                <td>3,287,263</td>
+                <th><img src="https://th.bing.com/th/id/R.386b04ef43de20783cfd91c058341870?rik=gxCNkXR1VbDNtw&riu=http%3a%2f%2fwww.happywalagift.com%2fwp-content%2fuploads%2f2015%2f08%2findian-flag-photos-hd-wallpapers-download-free-15-Aug-2015.jpg&ehk=knSVtPgI5pVX1KO4c8M3%2fmIFpIU7KRU67C%2bfBlcGeLc%3d&risl=&pid=ImgRaw&r=0" alt=""></th>
+            </tr>
+            <tr>
+                <td>Indonesia</td>
+                <td>Jakarta</td>
+                <td>1,904,569</td>
+                <th><img src="https://th.bing.com/th/id/R.ca8154784c8ae89920572a6e4bd1fe8d?rik=JhxaySKGNSmnnQ&riu=http%3a%2f%2fwww.rankflags.com%2fwp-content%2fuploads%2f2015%2f05%2fPicture-Of-Indonesia-Flag.jpg&ehk=D8nSGILjEumWgJmzVyh0nFnXFedxosP8jYW5F%2bk%2fJsA%3d&risl=&pid=ImgRaw&r=0" alt=""></th>
+            </tr>
+            <tr>
+                <td>Iran</td>
+                <td>Tehran</td>
+                <td>1,648,195</td>
+                <th><img src="https://tse2.mm.bing.net/th/id/OIP._QWX4DZGmHxyje35Mpj2lAHaFS?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Iraq</td>
+                <td>Baghdad</td>
+                <td>438,317</td>
+                <th><img src="https://th.bing.com/th/id/OIP.1IwjtD5Khac4L7P_bajEHwHaEK?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Ireland</td>
+                <td>Dublin</td>
+                <td>70,273</td>
+                <th><img src="https://tse3.mm.bing.net/th/id/OIP.AVXg25R2DTFtUvhKki1WZgHaE8?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Israel</td>
+                <td>Jerusalem</td>
+                <td>22,072</td>
+                <th><img src="https://th.bing.com/th/id/OIP.T1ND_bMo-tgw9wpG9jF8xgHaEt?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Italy</td>
+                <td>Rome</td>
+                <td>302,073</td>
+                <th><img src="https://th.bing.com/th/id/OIP.pvYyzUwxpJziN0r0_KFApAHaEK?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Jamaica</td>
+                <td>Kingston</td>
+                <td>10,991</td>
+                <th><img src="https://tse4.mm.bing.net/th/id/OIF.JlUmdig8yeZDhSiodvf3dA?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Japan</td>
+                <td>Tokyo</td>
+                <td>377,974</td>
+                <th><img src="https://th.bing.com/th/id/R.12a9e02aa7f57016fd6b34560abd1bfa?rik=ZiAUUlEeCeSVsA&riu=http%3a%2f%2fwww.rankflags.com%2fwp-content%2fuploads%2f2015%2f05%2fPicture-Of-Japan-Flag.jpg&ehk=AtcV477o%2fViy7WZe0lxqzrrpiyV%2f8G3y2gXxlZlfuHk%3d&risl=&pid=ImgRaw&r=0" alt=""></th>
+            </tr>
+            <tr>
+                <td>Jordan</td>
+                <td>Amman</td>
+                <td>89,342</td>
+                <th><img src="https://www.theflagshop.co.uk/pub/media/catalog/product/cache/1aa45e34d8351bef7860daeb50e7952c/j/o/jordan-flag-std.jpg" alt=""></th>
+            </tr>
+            <tr>
+                <td>Kazakhstan</td>
+                <td>Astana</td>
+                <td>2,724,900</td>
+                <th><img src="https://tse2.mm.bing.net/th/id/OIP.KcbkwIheW6QeD2lqaOJsSQEsDh?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Kenya</td>
+                <td>Nairobi</td>
+                <td>582,646</td>
+                <th><img src="https://www.theflagshop.co.uk/pub/media/catalog/product/cache/1aa45e34d8351bef7860daeb50e7952c/k/e/kenya-flag-std.jpg" alt=""></th>
+            </tr>
+            <tr>
+                <td>Kiribati</td>
+                <td>Tarawa</td>
+                <td>811</td>
+                <th><img src="https://th.bing.com/th/id/OIP.zaZ0BVtwKUVn62byWJKNkwHaH6?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Korea, North</td>
+                <td>Pyongyang</td>
+                <td>120,540</td>
+                <th><img src="https://tse2.mm.bing.net/th/id/OIP.kYMwaSBi31oEmVzC8hDWggHaEK?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Korea, South</td>
+                <td>Seoul</td>
+                <td>100,363</td>
+                <th><img src="https://www.theflagshop.co.uk/media/catalog/product/cache/1aa45e34d8351bef7860daeb50e7952c/s/o/south-korea-flag-std.jpg" alt=""></th>
+            </tr>
+            <tr>
+                <td>Kosovo</td>
+                <td>Pristina</td>
+                <td>10,887</td>
+                <th><img src="https://tse4.mm.bing.net/th/id/OIP.PORnPlKFAY4duM6BwczpkQHaFj?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Kuwait</td>
+                <td>Kuwait City</td>
+                <td>17,818</td>
+                <th><img src="https://tse4.mm.bing.net/th/id/OIP.KUTQ4eEk3EVhaNcMY4dNpwHaFO?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Kyrgyzstan</td>
+                <td>Bishkek</td>
+                <td>199,951</td>
+                <th><img src="https://tse2.mm.bing.net/th/id/OIP.5gWUewN6g-R-y54toWjOGAHaFj?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Laos</td>
+                <td>Vientiane</td>
+                <td>236,800</td>
+                <th><img src="https://tse3.mm.bing.net/th/id/OIP.RGlSQpcUAhRGC4GOeoC54gHaFj?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Latvia</td>
+                <td>Riga</td>
+                <td>64,589</td>
+                <th><img src="https://www.theflagshop.co.uk/pub/media/catalog/product/cache/1aa45e34d8351bef7860daeb50e7952c/l/a/latvia-flag-std.jpg" alt=""></th>
+            </tr>
+            <tr>
+                <td>Lebanon</td>
+                <td>Beirut</td>
+                <td>10,452</td>
+                <th><img src="https://www.rjtravelagency.com/wp-content/uploads/2023/07/Flag-of-Lebanon.jpg" alt=""></th>
+            </tr>
+            <tr>
+                <td>Lesotho</td>
+                <td>Maseru</td>
+                <td>30,355</td>
+                <th><img src="https://th.bing.com/th/id/OIP.fdH4Wv_SzTpeaMfx45klAwHaEc?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Liberia</td>
+                <td>Monrovia</td>
+                <td>111,369-2</td>
+                <th><img src="https://th.bing.com/th/id/OIP.fLqMrItiuTOIH0Y-dhVbrAHaFj?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Libya</td>
+                <td>Tripoli</td>
+                <td>1,759,540</td>
+                <th><img src="https://tse2.mm.bing.net/th/id/OIP.EsflfmhqUVXBhIlV9xoRLgHaE8?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Liechtenstein</td>
+                <td>Vaduz</td>
+                <td>160</td>
+                <th><img src="https://th.bing.com/th/id/OIP.KqN8r6EDUsHqg5gtoX1mgwHaEK?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Lithuania</td>
+                <td>Vilnius</td>
+                <td>65,300</td>
+                <th><img src="https://i.pinimg.com/originals/e9/62/a7/e962a70abce42da9191336e8363f20c3.jpg" alt=""></th>
+                
+            </tr>
+            <tr>
+                <td>Luxembourg</td>
+                <td>Luxembourg</td>
+                <td>2,586</td>
+                <th><img src="https://files.ekmcdn.com/0ec9a8/images/luxembourg-5ft-x-3ft-flag-1-930-p.jpg?v=1" alt=""></th>
+            </tr>
+            <tr>
+                <td>Madagascar</td>
+                <td>Antananarivo</td>
+                <td>587,041</td>
+                <th><img src="https://factsinstitute.com/wp-content/uploads/2020/04/facts-about-Madagascar-flag.jpg" alt=""></th>
+            </tr>
+                <td>Malawi</td>
+                <td>Lilongwe</td>
+                <td>118,480</td>
+                <th><img src="https://www.theflagshop.co.uk/media/catalog/product/cache/1aa45e34d8351bef7860daeb50e7952c/m/a/malawi-flag-std.jpg" alt=""></th>
+        </tr>
+            <tr>
+                <td>Malaysia</td>
+                <td>Kuala Lumpur</td>
+                <td>330,803</td>
+                <th><img src="https://th.bing.com/th/id/R.f94cc53f38d1dddc1952b46e65d6960a?rik=3hhKU1p4cVtipQ&riu=http%3a%2f%2fwww.rankflags.com%2fwp-content%2fuploads%2f2015%2f05%2fMalaysia-National-Flag-Image.jpg&ehk=s83dewJwVf6lGGl%2btmlwOW%2f30PKNh%2fI3YWmUO6WthvA%3d&risl=&pid=ImgRaw&r=0" alt=""></th>
+            </tr>
+            <tr>
+                <td>Maldives</td>
+                <td>Malé</td>
+                <td>298</td>
+                <th><img src="https://media.istockphoto.com/photos/maldives-flag-waving-in-the-blue-sky-picture-id827242028?k=20&m=827242028&s=612x612&w=0&h=3LJTYz1eQn_zgOuwj0peqPrXldj14hbLDi64G1yfCFw=" alt=""></th>
+            </tr>
+            <tr>
+                <td>Mali</td>
+                <td>Bamako</td>
+                <td>1,240,192</td>
+                <th><img src="https://tse2.mm.bing.net/th/id/OIP.jRcAsP3wIy5cOh80e3AjJQHaFj?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Malta</td>
+                <td>Valletta</td>
+                <td>316</td>
+                <th><img src="https://th.bing.com/th/id/R.92aaf7b6b44b0a1306d25fee77df31b0?rik=2OPwK7JFkKbGwg&riu=http%3a%2f%2f1.bp.blogspot.com%2f-ObFt2_Hg8kg%2fTwYLw0xgR2I%2fAAAAAAAA5Rk%2f1aNbtPJ7bv8%2fs1600%2fMalta_Flag2.jpg&ehk=QlxOWkXRVkdvEBbKnlKWnBYsxOXPFg4Xubj9CFtCGEM%3d&risl=&pid=ImgRaw&r=0" alt=""></th>
+            </tr>
+            <tr>
+                <td>Marshall Islands</td>
+                <td>Majuro</td>
+                <td>181</td>
+                <th><img src="https://www.theflagshop.co.uk/media/catalog/product/cache/1aa45e34d8351bef7860daeb50e7952c/m/a/marshall-islands-flag-std.jpg" alt=""></th>
+            </tr>
+            <tr>
+                <td>Mauritania</td>
+                <td>Nouakchott</td>
+                <td>1,030,700</td>
+                <th><img src="https://media.istockphoto.com/photos/flag-of-mauritania-picture-id996796966?k=6&m=996796966&s=612x612&w=0&h=wdNiWIc59KluZIsb0kNS3OTXvKUjxXOE1Jx_g2erOaI=" alt=""></th>
+            </tr>
+            <tr>
+                <td>Mauritius</td>
+                <td>Port Louis</td>
+                <td>2,040</td>
+                <th><img src="https://www.theflagshop.co.uk/media/catalog/product/cache/1aa45e34d8351bef7860daeb50e7952c/m/a/mauritius-flag-std.jpg" alt=""></th>
+            </tr>
+            <tr>
+                <td>Mexico</td>
+                <td>Mexico City</td>
+                <td>1,972,550</td>
+                <th><img src="https://www.tripsavvy.com/thmb/SQ-TnR_xkpStfm4pbl0jEh4-OGQ=/4242x2828/filters:fill(auto,1)/mexican-flag-653205502-58df19903df78c51624b37d6.jpg" alt=""></th>
+            </tr>
+            <tr>
+                <td>Micronesia</td>
+                <td>Palikir</td>
+                <td>702</td>
+                <th><img src="https://tse2.mm.bing.net/th/id/OIP.JLFXhYfq7QEyXMTFMRmR0wHaFj?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Moldova</td>
+                <td>Chisinau</td>
+                <td>33,846</td>
+                <th><img src="https://a-z-animals.com/media/2022/12/shutterstock_1995599723-1024x684.jpg" alt=""></th>
+            </tr>
+            <tr>
+                <td>Monaco</td>
+                <td>Monaco</td>
+                <td>203</td>
+                <th><img src="https://thumbs.dreamstime.com/z/national-flag-principality-monaco-has-been-heraldic-colors-house-grimaldi-least-present-design-was-adopted-123403539.jpg" alt=""></th>
+            </tr>
+            <tr>
+                <td>Mongolia</td>
+                <td>Ulaanbaatar</td>
+                <td>1,564,116</td>
+                <th><img src="https://th.bing.com/th/id/OIP.OrwhmNESAKT0yvt9q8tNjgHaEK?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Montenegro</td>
+                <td>Podgorica</td>
+                <td>13,810</td>
+                <th><img src="https://www.theflagshop.co.uk/media/catalog/product/cache/1aa45e34d8351bef7860daeb50e7952c/m/o/montenegro-flag-std.jpg" alt=""></th>
+            </tr>
+            <tr>
+                <td>Morocco</td>
+                <td>Rabat</td>
+                <td>446,550</td>
+                <th><img src="https://cdn.mappr.co/wp-content/uploads/2022/11/maroccan-flag.jpg?w=2048&h=1366&scale.option=fill&cw=2048&ch=1366&cx=center&cy=center" alt=""></th>
+            </tr>
+            <tr>
+                <td>Mozambique</td>
+                <td>Maputo</td>
+                <td>801,590</td>
+                <th><img src="https://cdn.britannica.com/23/4223-004-76407A84/Flag-Mozambique.jpg" alt=""></th>
+            </tr>
+            <tr>
+                <td>Myanmar</td>
+                <td>Naypyidaw</td>
+                <td>676,578</td>
+                <th><img src="https://cdn.britannica.com/34/4034-004-9D851F0F/Flag-Myanmar.jpg" alt=""></th>
+            </tr>
+            <tr>
+                <td>Namibia</td>
+                <td>Windhoek</td>
+                <td>824,292</td>
+                <th><img src="https://th.bing.com/th/id/R.40c68ce1ab11c8496c13dfe375a2c9d3?rik=Q1wgrDA5sPeg1Q&riu=http%3a%2f%2fwww.rankflags.com%2fwp-content%2fuploads%2f2015%2f04%2fPicture-Of-Namibia-Flag.jpg&ehk=zhUuYXIMsWUSMy1B9yJMdZ3pW%2bZtGsqbN1wsQev4xcU%3d&risl=&pid=ImgRaw&r=0" alt=""></th>
+            </tr>
+            <tr>
+                <td>Nauru</td>
+                <td>No official capital</td>
+                <td>21</td>
+                <th><img src="https://tse4.mm.bing.net/th/id/OIP.QMaM4asRyElsE9_jdaLJ0wHaEq?pid=ImgDet&w=474&h=298&rs=1&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Nepal</td>
+                <td>Kathmandu</td>
+                <td>147,516</td>
+                <th><img src="https://th.bing.com/th/id/OIP.a_-2Ax7XXCKNspEOyyPVIQHaEY?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Netherlands</td>
+                <td>Amsterdam</td>
+                <td>41,543</td>
+                <th><img src="https://th.bing.com/th/id/OIP.BhW2A6Xg-RDRHuKyW-3BIwHaE8?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>New Zealand</td>
+                <td>Wellington</td>
+                <td>268,021</td>
+                <th><img src="https://th.bing.com/th/id/OIP.5XGyM5UER4dkXaOahI5OawHaFj?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Nicaragua</td>
+                <td>Managua</td>
+                <td>130,373</td>
+                <th><img src="https://tse3.mm.bing.net/th/id/OIP.G89Qgb_xZpGTUl4ifO1pXAHaFj?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Niger</td>
+                <td>Niamey</td>
+                <td>1,267,000</td>
+                <th><img src="https://static.vecteezy.com/system/resources/previews/024/630/974/non_2x/flag-of-niger-vector.jpg" alt=""></th>
+            </tr>
+            <tr>
+                <td>Nigeria</td>
+                <td>Abuja</td>
+                <td>923,768</td>
+                <th><img src="https://tse4.mm.bing.net/th/id/OIP.4PJTMey4vNJ1wSsPfnA7hQHaDP?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>North Macedonia</td>
+                <td>Skopje</td>
+                <td>25,713</td>
+                <th><img src="https://www.theflagshop.co.uk/media/catalog/product/cache/1aa45e34d8351bef7860daeb50e7952c/m/a/macedonia-flag-std.jpg" alt=""></th>
+            </tr>
+            <tr>
+                <td>Norway</td>
+                <td>Oslo</td>
+                <td>385,207</td>
+                <th><img src="https://tse2.mm.bing.net/th/id/OIP.b8pCL_Tp2bnVryGCLvm0xwHaE8?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Oman</td>
+                <td>Muscat</td>
+                <td>309,500</td>
+                <th><img src="https://th.bing.com/th/id/R.94a445876f5677ab67f3cf22f1f53840?rik=NhocVz6eV5PO6A&riu=http%3a%2f%2fwww.rankflags.com%2fwp-content%2fuploads%2f2015%2f04%2fNational-Flag-Of-Oman.jpg&ehk=IsEOfzauQahGbEJsHU4TJLGYVWBtmEZYGD%2bFFWLXqbc%3d&risl=&pid=ImgRaw&r=0" alt=""></th>
+            </tr>
+            <tr>
+                <td>Pakistan</td>
+                <td>Islamabad</td>
+                <td>881,913</td>
+                <th><img src="https://www.theflagshop.co.uk/pub/media/catalog/product/cache/1aa45e34d8351bef7860daeb50e7952c/p/a/pakistan-flag-std.jpg" alt=""></th>
+            </tr>
+            <tr>
+                <td>Palau</td>
+                <td>Ngerulmud</td>
+                <td>458</td>
+                <th><img src="https://www.theflagshop.co.uk/pub/media/catalog/product/cache/1aa45e34d8351bef7860daeb50e7952c/p/a/palau-flag-std.jpg" alt=""></th>
+            </tr>
+            <tr>
+                <td>Palestine</td>
+                <td>Ramallah</td>
+                <td>6,020</td>
+                <th><img src="https://th.bing.com/th/id/R.c0422325612395fc442045215e956c41?rik=aN9vX77PohZqDA&riu=http%3a%2f%2fcdn.freewebstore.com%2forigin%2f413338%2f1519143452884_palestinian-flag.jpg&ehk=KstrpVoe8Epp3hcRq%2fCWS9qV7662cIRQG0wIjXJsz9M%3d&risl=&pid=ImgRaw&r=0" alt=""></th>
+            </tr>
+            <tr>
+                <td>Panama</td>
+                <td>Panama City</td>
+                <td>75,517</td>
+                <th><img src="https://th.bing.com/th/id/R.c0422325612395fc442045215e956c41?rik=aN9vX77PohZqDA&riu=http%3a%2f%2fcdn.freewebstore.com%2forigin%2f413338%2f1519143452884_palestinian-flag.jpg&ehk=KstrpVoe8Epp3hcRq%2fCWS9qV7662cIRQG0wIjXJsz9M%3d&risl=&pid=ImgRaw&r=0" alt=""></th>
+            </tr>
+            <tr>
+                <td>Papua New Guinea</td>
+                <td>Port Moresby</td>
+                <td>462,840</td>
+                <th><img src="https://tse2.mm.bing.net/th/id/OIP.UYV-VFT-HzHXYp093sQ4tgHaFj?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Paraguay</td>
+                <td>Asunción</td>
+                <td>406,752</td>
+                <th><img src="https://tse1.mm.bing.net/th/id/OIP.lUMLsLkPZXR8UrqiRA-14AHaFj?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Peru</td>
+                <td>Lima</td>
+                <td>1,285,216</td>
+                <th><img src="https://tse3.mm.bing.net/th/id/OIP.uQZsvoI58wAzNm-BP9PcFwHaEo?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Philippines</td>
+                <td>Manila</td>
+                <td>300,000</td>
+                <th><img src="https://tse2.mm.bing.net/th/id/OIP.-zDJLM2fMVQFKBh5eDdGMQHaFj?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Poland</td>
+                <td>Warsaw</td>
+                <td>312,685</td>
+                <th><img src="https://tse4.mm.bing.net/th/id/OIP.N9rSpmHN7WpbNQDNPom5sQHaE8?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Portugal</td>
+                <td>Lisbon</td>
+                <td>92,152</td>
+                <th><img src="https://th.bing.com/th/id/OIP.AnjQYbW30Z8yd6x_UZHi2AHaE7?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Qatar</td>
+                <td>Doha</td>
+                <td>11,581</td>
+                <th><img src="https://th.bing.com/th/id/OIP.4br9kgiNqTclKJ3VXhX5ogHaE7?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Romania</td>
+                <td>Bucharest</td>
+                <td>238,397</td>
+                <th><img src="https://i.pinimg.com/originals/ba/17/02/ba17029a1eb194695075ff1ccbbd3d90.jpg" alt=""></th>
+            </tr>
+            <tr>
+                <td>Russia</td>
+                <td>Moscow</td>
+                <td>17,098,242</td>
+                <th><img src="https://tse4.mm.bing.net/th/id/OIP.RQIvJcYOxXcEpTSgl5NcFgHaEo?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Rwanda</td>
+                <td>Kigali</td>
+                <td>26,798</td>
+                <th><img src="https://tse2.mm.bing.net/th/id/OIP.cUK4JvhS5QDY7zcuIvD-qgHaFj?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Saint Kitts and Nevis</td>
+                <td>Basseterre</td>
+                <td>261</td>
+                <th><img src="https://www.theflagshop.co.uk/pub/media/catalog/product/cache/1aa45e34d8351bef7860daeb50e7952c/s/t/st-kitts-_-nevis-flag-std_1.jpg" alt=""></th>
+            </tr>
+            <tr>
+                <td>Saint Lucia</td>
+                <td>Castries</td>
+                <td>617</td>
+                <th><img src="https://www.sandals.com/blog/content/images/2021/07/shutterstock_534800827-1.jpg" alt=""></th>
+            </tr>
+            <tr>
+                <td>Saint Vincent and the Grenadines</td>
+                <td>Kingstown</td>
+                <td>389</td>
+                <th><img src="https://tse3.mm.bing.net/th/id/OIP.q6NLgtsG4szZA5FyhxC3sgHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Samoa</td>
+                <td>Apia</td>
+                <td>2,831</td>
+                <th><img src="https://tse1.mm.bing.net/th/id/OIP.FTirBrd5QbOJRGLEPQKHZgHaEK?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>San Marino</td>
+                <td>San Marino</td>
+                <td>61</td>
+                <th><img src="https://tse2.mm.bing.net/th/id/OIP.ckv5amFY11hX5JXOHyVw9wHaFj?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Sao Tome and Principe</td>
+                <td>São Tomé</td>
+                <td>1,001</td>
+                <th><img src="https://th.bing.com/th/id/OIP.A1c8NTl9uBl2r4-pqoyfXgHaFj?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Saudi Arabia</td>
+                <td>Riyadh</td>
+                <td>2,149,690</td>
+                <th><img src="https://tse1.mm.bing.net/th/id/OIP.QJaa4EIkbpeuNUjcSYE-qAHaFk?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Senegal</td>
+                <td>Dakar</td>
+                <td>196,722</td>
+                <th><img src="https://tse4.mm.bing.net/th/id/OIP.bK_XwRmjUPzmjCq0FV23uAHaJ3?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Serbia</td>
+                <td>Belgrade</td>
+                <td>88,499</td>
+                <th><img src="https://tse1.explicit.bing.net/th/id/OIP.1ePFWcLvb34xfLm--tEcXAHaE8?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Seychelles</td>
+                <td>Victoria</td>
+                <td>455</td>
+                <th><img src="https://www.worldatlas.com/r/w2000-h1125-q90/upload/20/55/fb/shutterstock-179853023.jpg" alt=""></th>
+            </tr>
+            <tr>
+                <td>Sierra Leone</td>
+                <td>Freetown</td>
+                <td>73,252</td>
+                <th><img src="https://th.bing.com/th/id/OIP.kWCcYgmoKD5o_db6x1m2kwHaFj?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Singapore</td>
+                <td>Singapore</td>
+                <td>735</td>
+                <th><img src="https://tse3.mm.bing.net/th/id/OIP.rCSOVekavbY-WGkBjY3jQgHaFj?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Slovakia</td>
+                <td>Bratislava</td>
+                <td>49,035</td>
+                <th><img src="https://a-z-animals.com/media/2022/08/shutterstock_1909375006.jpg" alt=""></th>
+            </tr>
+            <tr>
+                <td>Slovenia</td>
+                <td>Ljubljana</td>
+                <td>20,271</td>
+                <th><img src="https://th.bing.com/th/id/R.6013a4b6ea7b17f2096c78d58224b883?rik=u3ktCPjD%2bSXzjw&riu=http%3a%2f%2fnode01.flagstat.net%2fmedia%2fimage%2f3604r.jpg&ehk=qffMy%2fYXki1LmeOIxkcJLwbHfDDrC9K2gUAeYlrnrl8%3d&risl=&pid=ImgRaw&r=0" alt=""></th>
+            </tr>
+            <tr>
+                <td>Solomon Islands</td>
+                <td>Honiara</td>
+                <td>28,896</td>
+                <th><img src="https://tse4.mm.bing.net/th/id/OIP.qSll_QHyzUhAfc0Vl_vYKAHaEK?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Somalia</td>
+                <td>Mogadishu</td>
+                <td>637,657</td>
+                <th><img src="https://th.bing.com/th/id/OIP.aO8Tud38O144o0Aazos5SQAAAA?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>South Africa</td>
+                <td>Pretoria</td>
+                <td>1,221,037</td>
+                <th><img src="https://tse2.mm.bing.net/th/id/OIP.3zg8UKnI1ZMQl5UEUX9hegHaFi?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>South Sudan</td>
+                <td>Juba</td>
+                <td>644,329</td>
+                <th><img src="https://c8.alamy.com/comp/2F8HG1R/south-sudan-national-flag-created-in-grunge-paint-style-2F8HG1R.jpg" alt=""></th>
+            </tr>
+            <tr>
+                <td>Spain</td>
+                <td>Madrid</td>
+                <td>506,030</td>
+                <th><img src="https://cdn.pixabay.com/photo/2017/04/13/11/06/spain-2227254_1280.jpg" alt=""></th>
+            </tr>
+            <tr>
+                <td>Sri Lanka</td>
+                <td>Sri Jayawardenepura Kotte</td>
+                <td>65,610</td>
+                <th><img src="https://tse3.mm.bing.net/th/id/OIP.FE4bA8BFw8hqME4qstozsAEsDI?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Sudan</td>
+                <td>Khartoum</td>
+                <td>1,886,068</td>
+                <th><img src="https://images.rawpixel.com/image_800/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA1L2pvYjk0Ni1uLTAxNS5qcGc.jpg" alt=""></th>
+            </tr>
+            <tr>
+                <td>Suriname</td>
+                <td>Paramaribo</td>
+                <td>163,820</td>
+                <th><img src="https://tse2.mm.bing.net/th/id/OIP.JP-FRsZaCBMAfBDZo1C6vgHaFj?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Sweden</td>
+                <td>Stockholm</td>
+                <td>450,295</td>
+                <th><img src="https://tse4.mm.bing.net/th/id/OIP.UnJ-LWKO-xZPoVmVhApmyAHaFj?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Switzerland</td>
+                <td>Bern</td>
+                <td>41,285</td>
+                <th><img src="https://tse2.mm.bing.net/th/id/OIP.-Q9v5-5l8Om9RRcDL4SwiwHaFj?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Syria</td>
+                <td>Damascus</td>
+                <td>185,180</td>
+                <th><img src="https://tse4.mm.bing.net/th/id/OIP.lrX9RrXyagjRktM_prbUBAHaE6?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Taiwan</td>
+                <td>Taipei</td>
+                <td>36,197</td>
+                <th><img src="https://th.bing.com/th/id/OIP.YLHeXjrwKVbO5f92LtPP4AHaEK?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+            <tr>
+                <td>Tajikistan</td>
+                <td>Dushanbe</td>
+                <td>143,099</td>
+                <th><img src="https://img.freepik.com/free-photo/flag-tajikistan_1401-237.jpg?t=st=1718778490~exp=1718782090~hmac=4ef75b16ac75bb93c8146c7cf4bd2d9077eedfcfb6645f7a19cae4f18a3bfbbc&w=1480" alt=""></th>
+            </tr>
+            <tr>
+                <td>Tanzania</td>
+                <td>Dodoma</td>
+                <td>947,300</td>
+                <th><img src="https://media.istockphoto.com/photos/tanzania-national-flag-waving-on-pole-against-sunny-blue-sky-high-picture-id1129172511?k=6&m=1129172511&s=612x612&w=0&h=x4mSU6xjbViuiriTJZmaUGA3LhfX7vB7nHz0G7UH7oQ=" alt=""></th>
+            </tr>
+            <tr>
+                <td>Thailand</td>
+                <td>Bangkok</td>
+                <td>513,120</td>
+                <th><img src="https://th.bing.com/th/id/OIP.7J4JyswFTqY1DzuFnZCBkgAAAA?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></th>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
